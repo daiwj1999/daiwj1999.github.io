@@ -1,0 +1,523 @@
+/* Lato Webfonts (from Jon Barron / Yujia Zheng template) */
+/* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 400;
+  src: local('Lato Italic'), local('Lato-Italic'), url(https://fonts.gstatic.com/s/lato/v15/S6u8w4BMUTPHjxsAUi-qNiXg7eU0.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 400;
+  src: local('Lato Italic'), local('Lato-Italic'), url(https://fonts.gstatic.com/s/lato/v15/S6u8w4BMUTPHjxsAXC-qNiXg7Q.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 700;
+  src: local('Lato Bold Italic'), local('Lato-BoldItalic'), url(https://fonts.gstatic.com/s/lato/v15/S6u_w4BMUTPHjxsI5wq_FQftx9897sxZ.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 700;
+  src: local('Lato Bold Italic'), local('Lato-BoldItalic'), url(https://fonts.gstatic.com/s/lato/v15/S6u_w4BMUTPHjxsI5wq_Gwftx9897g.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Lato Regular'), local('Lato-Regular'), url(https://fonts.gstatic.com/s/lato/v15/S6uyw4BMUTPHjxAwXiWtFCfQ7A.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Lato Regular'), local('Lato-Regular'), url(https://fonts.gstatic.com/s/lato/v15/S6uyw4BMUTPHjx4wXiWtFCc.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gstatic.com/s/lato/v15/S6u9w4BMUTPHh6UVSwaPGQ3q5d0N7w.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gstatic.com/s/lato/v15/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ==========================================================================
+   1. Base Typography & Light Mode Defaults (Explicit canvas & text colors)
+   ========================================================================== */
+html {
+  color-scheme: light dark;
+  -webkit-text-size-adjust: 100% !important;
+  -moz-text-size-adjust: 100% !important;
+  text-size-adjust: 100% !important;
+}
+
+html,
+body {
+  background-color: #ffffff;
+  color: #111111;
+  margin: 0;
+}
+
+body {
+  padding-bottom: 48px;
+}
+
+body,
+td,
+th,
+tr,
+p,
+a,
+li,
+ul {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 15px;
+}
+
+body,
+td,
+th,
+p,
+li {
+  line-height: 1.5;
+}
+
+a {
+  color: #1772d0;
+  text-decoration: none;
+}
+
+a:focus,
+a:hover {
+  color: #f09228;
+  text-decoration: none;
+}
+
+b {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-style: italic;
+  font-size: 15px;
+  color: #1772d0;
+}
+
+strong {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 15px;
+  color: #6eaee8;
+}
+
+/* Keep bold+italic / bold+underlined text in primary body text color */
+strong em,
+strong u {
+  color: #111111;
+}
+
+u {
+  text-decoration: underline;
+  text-decoration-color: #ffe000;
+  text-decoration-thickness: 2px;
+}
+
+h0 {
+  font-weight: bold;
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+}
+
+h1 {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+}
+
+h2 {
+  margin: 14px 0 6px 0;
+  font-weight: bold;
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 20px;
+  color: #1772d0;
+  text-decoration: underline;
+  text-decoration-color: #fecb2f;
+  text-decoration-thickness: 2px;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  max-width: 1000px;
+  margin: 24px auto;
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0));
+}
+
+.papertitle {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.name {
+  padding-top: 20px;
+  margin: 0 0 6px 0;
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 34px;
+  letter-spacing: -0.2px;
+}
+
+.one {
+  width: 160px;
+  height: 160px;
+  position: relative;
+}
+
+.two {
+  width: 160px;
+  height: 160px;
+  position: absolute;
+  transition: opacity .2s ease-in-out;
+  -moz-transition: opacity .2s ease-in-out;
+  -webkit-transition: opacity .2s ease-in-out;
+}
+
+.fade {
+  transition: opacity .2s ease-in-out;
+  -moz-transition: opacity .2s ease-in-out;
+  -webkit-transition: opacity .2s ease-in-out;
+}
+
+span.highlight,
+tr.highlight-row {
+  background-color: #fff8dd;
+}
+
+::selection {
+  background: #cce4ff;
+}
+
+/* ==========================================================================
+   2. Desktop Layout & Proportions (1000px container, 72:28 bio, fixed thumb)
+   ========================================================================== */
+#top {
+  max-width: 1000px !important;
+}
+
+/* Top Bio & Profile Photo */
+td.intro-text {
+  width: 72% !important;
+}
+
+td.intro-text > p:first-child {
+  text-align: left !important;
+  margin: 0 0 8px 0;
+}
+
+/* Pill buttons for bio links (hides '|' text dividers via font-size: 0) */
+td.intro-text > p.intro-links {
+  text-align: left !important;
+  font-size: 0;
+  margin-top: 14px;
+}
+
+td.intro-text > p.intro-links a {
+  display: inline-block;
+  font-size: 14px;
+  padding: 4px 14px;
+  margin: 0 8px 6px 0;
+  border: 1px solid #c9d6e8;
+  border-radius: 999px;
+}
+
+td.intro-text > p.intro-links a:hover {
+  border-color: #f09228;
+}
+
+td.intro-photo {
+  width: 28% !important;
+  max-width: none !important;
+  padding-top: 2.5% !important;
+  text-align: center;
+  vertical-align: middle;
+}
+
+td.intro-photo img {
+  width: 200px !important;
+  max-width: 100% !important;
+}
+
+/* News Scrollable Box */
+#news {
+  overflow: auto;
+  height: 120px;
+  padding-right: 6px;
+}
+
+#news p:first-child {
+  margin-top: 0;
+}
+
+/* Research / Publications Table */
+td.paper-thumb,
+td.paper-info {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  vertical-align: middle;
+}
+
+td.paper-thumb {
+  width: 200px !important;
+  padding-left: 16px !important;
+  padding-right: 10px !important;
+  text-align: center;
+}
+
+td.paper-thumb img {
+  width: 180px;
+  height: 100px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+td.paper-info {
+  width: auto !important;
+  padding-right: 16px;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+blockquote {
+  border-left: 0.35em solid #a5d6fe;
+  padding: 0 0 0 1em;
+  margin: 0;
+}
+
+tr.spacer-row td {
+  padding: 4px !important;
+}
+
+.newsbox {
+  background: #fafafa;
+  border-left: 1em solid #004180;
+  padding: 12px 16px;
+  margin: 0.2em 0 0.8em 0;
+  border-radius: 10px;
+}
+
+/* Custom em-dash list under Miscellanea */
+ul.dashed-list {
+  list-style-type: none;
+  text-indent: -20px;
+}
+
+ul.dashed-list li {
+  margin-bottom: 4px;
+}
+
+ul.dashed-list li::before {
+  content: "— ";
+  margin-left: -20px;
+  font-weight: bold;
+  color: #fecb2f;
+}
+
+/* ==========================================================================
+   3. Mobile Narrow-Screen Adaptation (Stack side-by-side into top-to-bottom)
+   ========================================================================== */
+@media (max-width: 600px) {
+  /* Stack Bio text (top) and Profile photo (bottom centered) */
+  td.intro-text,
+  td.intro-photo {
+    display: block;
+    width: auto !important;
+    max-width: none !important;
+  }
+
+  td.intro-text {
+    padding: 4% 20px 2% 20px !important;
+  }
+
+  td.intro-text > p:first-child,
+  td.intro-text > p.intro-links {
+    text-align: center !important;
+  }
+
+  .name {
+    padding-top: 8px;
+    font-size: 30px;
+  }
+
+  td.intro-text > p.intro-links a {
+    margin: 0 4px 6px 4px;
+  }
+
+  td.intro-photo {
+    padding: 0 20px 16px 20px !important;
+    text-align: center;
+  }
+
+  td.intro-photo img {
+    width: 50% !important;
+    max-width: 180px !important;
+  }
+
+  /* Stack each paper: Figure on top, Description full-width below */
+  table.research-table,
+  table.research-table > tbody {
+    display: block;
+    width: 100%;
+  }
+
+  tr.paper-row {
+    display: block;
+    margin: 0 12px;
+    padding: 10px 8px;
+    border-radius: 6px;
+  }
+
+  tr.spacer-row {
+    display: block;
+    height: 6px;
+  }
+
+  tr.spacer-row td {
+    display: none;
+  }
+
+  td.paper-thumb,
+  td.paper-info {
+    display: block;
+    width: auto !important;
+  }
+
+  td.paper-thumb {
+    text-align: left;
+    padding: 0 0 8px 0 !important;
+  }
+
+  td.paper-thumb img {
+    width: 100%;
+    max-width: 320px;
+    height: 115px;
+    margin: 0;
+    object-fit: contain;
+    object-position: left center;
+  }
+
+  td.paper-info {
+    padding: 0 !important;
+  }
+
+  /* Remove left indent on mobile so text aligns flush under thumbnail */
+  td.paper-info blockquote {
+    border-left: none;
+    padding-left: 0;
+  }
+}
+
+/* ==========================================================================
+   4. Automatic Dark Mode (Follows visitor's OS / Safari default setting)
+   ========================================================================== */
+@media (prefers-color-scheme: dark) {
+  html,
+  body {
+    background-color: #16181c;
+    color: #e2e4e8;
+  }
+
+  a {
+    color: #6cb4ff;
+  }
+
+  a:focus,
+  a:hover {
+    color: #f5a34b;
+  }
+
+  b {
+    color: #6cb4ff;
+  }
+
+  strong {
+    color: #8cc4ff;
+  }
+
+  strong em,
+  strong u {
+    color: #e2e4e8;
+  }
+
+  u {
+    text-decoration-color: #ffd43b;
+  }
+
+  h1 {
+    color: #f0f2f5;
+  }
+
+  h2 {
+    color: #6cb4ff;
+    text-decoration-color: #fecb2f;
+  }
+
+  hr {
+    background-image: linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0));
+  }
+
+  td.intro-text > p.intro-links a {
+    border-color: #3a4656;
+  }
+
+  td.intro-text > p.intro-links a:hover {
+    border-color: #f5a34b;
+  }
+
+  span.highlight,
+  tr.highlight-row {
+    background-color: #2b2616;
+  }
+
+  blockquote {
+    border-left-color: #3d6a99;
+  }
+
+  .newsbox {
+    background: #1f2329;
+    border-left-color: #6cb4ff;
+  }
+
+  ::selection {
+    background: #264f78;
+    color: #ffffff;
+  }
+
+  /* Keep academic figures & transparent SVG logos legible on a white card */
+  td.paper-thumb img {
+    background: #ffffff;
+    border-radius: 4px;
+    padding: 3px;
+    box-sizing: border-box;
+    object-position: center;
+  }
+}
