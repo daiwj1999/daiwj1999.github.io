@@ -317,7 +317,7 @@ blockquote {
 }
 
 tr.spacer-row td {
-  padding: 4px !important;
+  padding: 10px !important;
 }
 
 .newsbox {
@@ -392,7 +392,7 @@ ul.dashed-list li::before {
 
   tr.spacer-row {
     display: block;
-    height: 6px;
+    height: 20px;
   }
 
   tr.spacer-row td {
@@ -414,9 +414,9 @@ ul.dashed-list li::before {
     width: 100%;
     max-width: 320px;
     height: 115px;
-    margin: 0;
+    margin: 0 auto;
     object-fit: contain;
-    object-position: left center;
+    object-position: center;
   }
 
   td.paper-info {
