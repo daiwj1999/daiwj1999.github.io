@@ -102,7 +102,7 @@ td,
 th,
 p,
 li {
-  line-height: 1.5;
+  line-height: 1.4;
 }
 
 /* Original link blue & hover underline effect (without background fill) */
@@ -176,7 +176,7 @@ h2 {
 hr {
   border: 0;
   height: 1px;
-  max-width: 1000px;
+  max-width: 900px;
   margin: 24px auto;
   background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
 }
@@ -236,12 +236,12 @@ tr.highlight-row {
    2. Desktop Layout & Proportions (1000px container, 72:28 bio, fixed thumb)
    ========================================================================== */
 #top {
-  max-width: 1000px !important;
+  max-width: 900px !important;
 }
 
 /* Top Bio & Profile Photo: 65:35 split so 1:1 photo height aligns with full left bio column */
 td.intro-text {
-  width: 65% !important;
+  width: 63% !important;
   vertical-align: middle;
 }
 
@@ -254,7 +254,7 @@ td.intro-text > p:last-child {
 }
 
 td.intro-photo {
-  width: 35% !important;
+  width: 37% !important;
   max-width: none !important;
   padding: 2.5% !important;
   text-align: center;
@@ -294,9 +294,19 @@ td.paper-thumb {
   text-align: center;
 }
 
+/*
 td.paper-thumb img {
   width: 180px;
   height: 100px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+*/
+td.paper-thumb img {
+  width: 185px;        /* 想完全恢复旧版 200px 宽度也可设为 195px（并把上面 291 行左列宽从 200px 改为 210px） */
+  height: auto;        /* 关键：取消写死的 100px，按原图比例自然撑开高度 */
+  max-height: 160px;   /* 保底上限：只防极端竖长图，1.3:1 的双排图/封面（约 140px 高）完全不受限 */
   object-fit: contain;
   display: block;
   margin: 0 auto;
@@ -335,7 +345,7 @@ ul.dashed-list {
 }
 
 ul.dashed-list li {
-  margin-bottom: 4px;
+  margin-bottom: 2px;
 }
 
 ul.dashed-list li::before {
@@ -350,6 +360,10 @@ ul.dashed-list li::before {
    ========================================================================== */
 @media (max-width: 600px) {
   /* Stack Bio text (top) and Profile photo (bottom centered) */
+    body {
+    padding-left: 16px;   /* 在原有基础上左右各多留 12px 空白（可根据观感调为 10px ~ 18px） */
+    padding-right: 16px;
+    }
   td.intro-text,
   td.intro-photo {
     display: block;
@@ -410,6 +424,7 @@ ul.dashed-list li::before {
     padding: 0 0 8px 0 !important;
   }
 
+/*
   td.paper-thumb img {
     width: 100%;
     max-width: 320px;
@@ -418,6 +433,16 @@ ul.dashed-list li::before {
     object-fit: contain;
     object-position: center;
   }
+*/
+td.paper-thumb img {
+  width: 88%;          /* 占卡片宽度的 88% 左右，视觉大小最均衡 */
+  max-width: 280px;    /* 限制扁长 Logo（如 IEEE ComSoc）不要撑得过大 */
+  height: auto;        /* 关键：取消写死的 115px */
+  max-height: 200px;   /* 给接近 1:1 的配图和封面留足高度，不再缩成小块 */
+  margin: 0 auto;
+  object-fit: contain;
+  object-position: center;
+}
 
   td.paper-info {
     padding: 0 !important;
